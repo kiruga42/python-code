@@ -1,7 +1,7 @@
 {
     "Anna":{
         "age": 20,
-        "f_habbits": ["reaging books","listening to music"], 
+        "f_habbits": ["reading books","listening to music"], 
         "f_num" : 278
     }
 }
